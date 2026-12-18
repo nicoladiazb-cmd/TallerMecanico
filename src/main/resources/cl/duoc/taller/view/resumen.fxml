@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="16.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.taller.controller.ResumenController">
+    <padding><Insets bottom="24.0" left="24.0" right="24.0" top="24.0" /></padding>
+    <Label styleClass="titulo" text="Resumen del taller" />
+    <HBox spacing="14.0">
+        <VBox spacing="4.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label styleClass="tarjeta-titulo" text="Pendientes" />
+            <Label fx:id="lblPendientes" styleClass="tarjeta-valor" text="0" />
+        </VBox>
+        <VBox spacing="4.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label styleClass="tarjeta-titulo" text="En proceso" />
+            <Label fx:id="lblEnProceso" styleClass="tarjeta-valor" text="0" />
+        </VBox>
+        <VBox spacing="4.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label styleClass="tarjeta-titulo" text="Entregadas" />
+            <Label fx:id="lblEntregadas" styleClass="tarjeta-valor" text="0" />
+        </VBox>
+        <VBox spacing="4.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label styleClass="tarjeta-titulo" text="Total facturado" />
+            <Label fx:id="lblTotal" styleClass="tarjeta-valor" text="0" />
+        </VBox>
+    </HBox>
+    <Label styleClass="subtitulo" text="Facturado por tipo de vehículo (órdenes entregadas)" />
+    <ListView fx:id="listaTotales" prefHeight="160.0" />
+</VBox>

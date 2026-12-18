@@ -1,0 +1,56 @@
+.root {
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f8;
+}
+.menu {
+    -fx-background-color: #1e3a5f;
+}
+.menu-titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 14 0;
+}
+.menu-boton {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12 9 12;
+}
+.menu-boton:hover {
+    -fx-background-color: #2f5482;
+}
+.titulo {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+.subtitulo {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.tarjeta {
+    -fx-background-color: white;
+    -fx-border-color: #d5dbe1;
+    -fx-padding: 14;
+}
+.tarjeta-titulo {
+    -fx-text-fill: #51606f;
+}
+.tarjeta-valor {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.boton-principal {
+    -fx-background-color: #1e6bb8;
+    -fx-text-fill: white;
+}
+.boton-eliminar {
+    -fx-background-color: #b3261e;
+    -fx-text-fill: white;
+}
+.mensaje {
+    -fx-text-fill: #1b6e3c;
+}
+.mensaje-error {
+    -fx-text-fill: #b3261e;
+}
